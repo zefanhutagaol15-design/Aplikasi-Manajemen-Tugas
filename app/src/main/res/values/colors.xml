@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#4F46E5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_main">#1E293B</color>
+    <color name="text_sub">#64748B</color>
+    <color name="bg_gray">#F1F5F9</color>
+    <color name="status_selesai">#10B981</color>
+    <color name="status_belum">#EF4444</color>
+</resources>

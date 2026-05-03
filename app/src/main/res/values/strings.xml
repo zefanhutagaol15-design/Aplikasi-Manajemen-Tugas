@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AplikasiManajemenTugas</string>
+
+    <string-array name="status_array">
+        <item>Belum</item>
+        <item>Selesai</item>
+    </string-array>
+
+</resources>
